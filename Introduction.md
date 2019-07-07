@@ -1,3 +1,0 @@
-#BossShopPro
-### What is BossShopPro?
-
