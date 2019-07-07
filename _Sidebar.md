@@ -7,8 +7,8 @@
 * [Server Pinging](https://github.com/instantout/BossShopPro/wiki/Server-Pinging)
 * [Price Types](https://github.com/instantout/BossShopPro/wiki/Price-Types)
 * [Reward Types](https://github.com/instantout/BossShopPro/wiki/Reward-Types)
-* [Commands]()
-* [Permissions]()
+* [Commands](https://github.com/instantout/BossShopPro/wiki#commands)
+* [Permissions](https://github.com/instantout/BossShopPro/wiki#permissions)
 #### Features
 * [Advanced Options](https://github.com/instantout/BossShopPro/wiki/Advanced-Options)
 * [Item Data](https://github.com/instantout/BossShopPro/wiki/Item-Data)
