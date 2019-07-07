@@ -1,5 +1,5 @@
 ### Information
-* [**Introduction**](https://github.com/instantout/BossShopPro/wiki/home)
+* [**Introduction**](https://github.com/instantout/BossShopPro/wiki#what-is-bossshoppro)
 * [**FAQ**](https://github.com/instantout/BossShopPro/wiki/Configuration)
 #### Setup & Installation
 * [Configuration](https://github.com/instantout/BossShopPro/wiki/Configuration)
