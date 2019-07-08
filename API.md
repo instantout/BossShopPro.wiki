@@ -1,0 +1,1 @@
+* [**How to hook into BossShopPro**](https://www.spigotmc.org/wiki/bossshoppro-api/)
