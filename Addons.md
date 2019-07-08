@@ -1,0 +1,7 @@
+* [**LimitedUses**](https://www.spigotmc.org/resources/limiteduses-bsp-allows-to-limit-the-amount-of-uses-of-shop-items.26275/)
+* [**ThirdCurrency**](https://www.spigotmc.org/resources/thirdcurrency-bsp-adds-support-for-more-currencies.26273/)
+* [**PlayerShops**](https://www.spigotmc.org/resources/playershops-gui-bsp-allow-players-to-create-public-shops.29568/)
+* [**TrickyShops**](https://www.spigotmc.org/resources/trickyshops-bsp-makes-creating-shops-way-faster.26269/)
+* [**ItemShops**](https://www.spigotmc.org/resources/itemshops-bsp-create-fancy-gui-shops-with-minimal-effort.26640/)
+* [**GuiShopManager**](https://www.spigotmc.org/resources/guishopmanager-bsp-adds-new-ways-to-open-a-shop.26272/)
+* [**EssentialsGui**](https://www.spigotmc.org/resources/essentialsgui-bsp-playerfriendly-essentials-warp-and-kit-gui.34023/)
