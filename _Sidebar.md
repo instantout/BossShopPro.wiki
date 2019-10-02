@@ -3,7 +3,7 @@
 * [**FAQ**](https://github.com/instantout/BossShopPro/wiki/Configuration)
 #### Setup & Installation
 * [Configuration](https://github.com/instantout/BossShopPro/wiki/Configuration)
-* [Placeholders](https://github.com/instantout/BossShopPro/wiki/Placeholders)
+* [Placeholders & Symbols](https://github.com/instantout/BossShopPro/wiki/Placeholders)
 * [Server Pinging](https://github.com/instantout/BossShopPro/wiki/Server-Pinging)
 * [Price Types](https://github.com/instantout/BossShopPro/wiki/Price-Types)
 * [Reward Types](https://github.com/instantout/BossShopPro/wiki/Reward-Types)
