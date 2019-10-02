@@ -1,8 +1,8 @@
-* [**LimitedUses**](https://www.spigotmc.org/resources/limiteduses-bsp-allows-to-limit-the-amount-of-uses-of-shop-items.26275/)
-* [**ThirdCurrency**](https://www.spigotmc.org/resources/thirdcurrency-bsp-adds-support-for-more-currencies.26273/)
-* [**PlayerShops**](https://www.spigotmc.org/resources/playershops-gui-bsp-allow-players-to-create-public-shops.29568/)
-* [**TrickyShops**](https://www.spigotmc.org/resources/trickyshops-bsp-makes-creating-shops-way-faster.26269/)
-* [**ItemShops**](https://www.spigotmc.org/resources/itemshops-bsp-create-fancy-gui-shops-with-minimal-effort.26640/)
-* [**GuiShopManager**](https://www.spigotmc.org/resources/guishopmanager-bsp-adds-new-ways-to-open-a-shop.26272/)
-* [**EssentialsGui**](https://www.spigotmc.org/resources/essentialsgui-bsp-playerfriendly-essentials-warp-and-kit-gui.34023/)
-* [**Citizens integration**](https://www.spigotmc.org/resources/bsaddon-citizens-integration.47524/)
+* [**LimitedUses**](https://www.spigotmc.org/resources/limiteduses-bsp-allows-to-limit-the-amount-of-uses-of-shop-items.26275/) Allows to limit the amount of uses of items by adding a new type of condition.
+* [**ThirdCurrency**](https://www.spigotmc.org/resources/thirdcurrency-bsp-adds-support-for-more-currencies.26273/) Supports for a additional currencies, which can be used in shops.
+* [**PlayerShops**](https://www.spigotmc.org/resources/playershops-gui-bsp-allow-players-to-create-public-shops.29568/) Allows players to create public GUI Shops to sell their items.
+* [**TrickyShops**](https://www.spigotmc.org/resources/trickyshops-bsp-makes-creating-shops-way-faster.26269/) Makes creating shops way faster by simple tricks.
+* [**ItemShops**](https://www.spigotmc.org/resources/itemshops-bsp-create-fancy-gui-shops-with-minimal-effort.26640/) Generates wonderful buy- and sellshops (GUI) using BossShopPro.
+* [**GuiShopManager**](https://www.spigotmc.org/resources/guishopmanager-bsp-adds-new-ways-to-open-a-shop.26272/) Allows opening shop/menu GUIs or executing commands by clicking an inventory item.
+* [**EssentialsGui**](https://www.spigotmc.org/resources/essentialsgui-bsp-playerfriendly-essentials-warp-and-kit-gui.34023/) Creates userfriendly warp and kit GUI menu using the Essentials configuration files.
+* [**Citizens integration**](https://www.spigotmc.org/resources/bsaddon-citizens-integration.47524/) Allows adding NPCs.
