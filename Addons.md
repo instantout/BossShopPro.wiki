@@ -5,3 +5,4 @@
 * [**ItemShops**](https://www.spigotmc.org/resources/itemshops-bsp-create-fancy-gui-shops-with-minimal-effort.26640/)
 * [**GuiShopManager**](https://www.spigotmc.org/resources/guishopmanager-bsp-adds-new-ways-to-open-a-shop.26272/)
 * [**EssentialsGui**](https://www.spigotmc.org/resources/essentialsgui-bsp-playerfriendly-essentials-warp-and-kit-gui.34023/)
+* [**Citizens integration**](https://www.spigotmc.org/resources/bsaddon-citizens-integration.47524/)
