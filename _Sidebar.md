@@ -1,6 +1,6 @@
 ### Information
 * [**Introduction**](https://github.com/instantout/BossShopPro/wiki#what-is-bossshoppro)
-* [**FAQ**](https://github.com/instantout/BossShopPro/wiki/Configuration)
+* [**FAQ**](https://github.com/instantout/BossShopPro/wiki/FAQ)
 * [**Discord Server**]()
 #### Setup & Installation
 * [Configuration](https://github.com/instantout/BossShopPro/wiki/Configuration)
