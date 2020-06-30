@@ -19,7 +19,7 @@ You set up your shops and menus once. That can either be done by hand or with a 
 ## Features
 * Infinite shops are possible
 * Color code support (including bold etc.)
-* [Placeholder and symbol support]() (refreshing live)
+* [Placeholder and symbol support](https://github.com/instantout/BossShopPro/wiki/Placeholders) (refreshing live)
 * Unbeatable anti-dupe protection
 * Great performance: Loading all shops once on startup
 * Display the balance or points of your players in live-time
