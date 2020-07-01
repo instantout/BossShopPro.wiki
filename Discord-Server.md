@@ -1,3 +1,3 @@
-Discord Server?
+Discord Server?!
 
 Still thinking...
