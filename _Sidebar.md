@@ -17,6 +17,12 @@
 * [Conditions](https://github.com/instantout/BossShopPro/wiki/Conditions)
 * [Addons](https://github.com/instantout/BossShopPro/wiki/Addons)
 * [API](https://github.com/instantout/BossShopPro/wiki/API)
+#### ADD-ONS
+* [1]()
+* [2]()
+* [3]()
+* [4]()
+* [5]()
 #### Community Guide
 * [Examples](https://github.com/instantout/BossShopPro/wiki/BSP-Examples)
 * [Videos](https://github.com/instantout/BossShopPro/wiki/BSP-Videos)
